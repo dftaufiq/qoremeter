@@ -1,5 +1,8 @@
 # QoreMeter
 
+**Fest status:** submitted to QoreChain — Build Before Q-Day on 2 Dec 2026; the fest checker verifies this project's on-chain features (see the project page in My space on build.qorechain.io).
+
+
 **Demo video (YouTube):** https://www.youtube.com/watch?v=Qmf-PxsZx7w
 
 
