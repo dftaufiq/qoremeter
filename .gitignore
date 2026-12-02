@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+*.env
+!/.env.example
+out/
+cache/
+broadcast/
+dist/
+*.log
+artifacts/
+ignition/deployments/
