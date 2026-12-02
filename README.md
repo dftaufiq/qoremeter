@@ -1,5 +1,8 @@
 # QoreMeter
 
+**Demo video (YouTube):** https://www.youtube.com/watch?v=Qmf-PxsZx7w
+
+
 **Build Before Q-Day — Advanced Track A: Post-Quantum AI Agents** · QoreChain testnet (`qorechain-diana`)
 
 > An AI agent that pays for APIs **by the call** — every meter reading is signed
