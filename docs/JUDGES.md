@@ -1,8 +1,10 @@
 # For Judges — the five-minute route
 
-**QoreMeter**: an AI agent pays for API calls one at a time. Every meter
-ticket is signed post-quantum by the provider and verified on chain; the
-agent's spending mandate is enforced by the chain, not by the agent.
+**QoreMeter**: the on-chain settlement layer for an AI agent that pays for
+API calls one at a time. Every meter ticket is signed post-quantum by the
+provider (here, a signing account issuing tickets for batches of metered
+calls) and verified on chain; the agent's spending mandate is enforced by
+the chain, not by the agent.
 
 ## 1. See it run (2 minutes)
 
