@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e14"/>
+      <stop offset="1" stop-color="#131a2a"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- lattice / quantum grid motif -->
+  <g stroke="#1e293b" stroke-width="2">
+    <path d="M0 150 H1600 M0 300 H1600 M0 450 H1600 M0 600 H1600 M0 750 H1600"/>
+    <path d="M200 0 V900 M400 0 V900 M600 0 V900 M800 0 V900 M1000 0 V900 M1200 0 V900 M1400 0 V900"/>
+  </g>
+  <g fill="#334155">
+    <circle cx="200" cy="150" r="6"/><circle cx="600" cy="150" r="6"/><circle cx="1000" cy="150" r="6"/><circle cx="1400" cy="150" r="6"/>
+    <circle cx="400" cy="450" r="6"/><circle cx="800" cy="450" r="6"/><circle cx="1200" cy="450" r="6"/>
+    <circle cx="200" cy="750" r="6"/><circle cx="600" cy="750" r="6"/><circle cx="1000" cy="750" r="6"/><circle cx="1400" cy="750" r="6"/>
+  </g>
+  <!-- shield with a meter gauge -->
+  <g transform="translate(800 320)">
+    <path d="M0 -170 C60 -140 120 -130 170 -130 C170 40 130 140 0 200 C-130 140 -170 40 -170 -130 C-120 -130 -60 -140 0 -170 Z"
+          fill="none" stroke="url(#shield)" stroke-width="14"/>
+    <!-- gauge arc -->
+    <path d="M-95 55 A110 110 0 0 1 95 55" fill="none" stroke="#22d3ee" stroke-width="13" stroke-linecap="round"/>
+    <!-- gauge ticks -->
+    <g stroke="#e2e8f0" stroke-width="8" stroke-linecap="round">
+      <path d="M-95 55 L-76 44"/>
+      <path d="M-66 -22 L-52 -8"/>
+      <path d="M0 -55 V-34"/>
+      <path d="M66 -22 L52 -8"/>
+      <path d="M95 55 L76 44"/>
+    </g>
+    <!-- needle -->
+    <path d="M0 40 L44 -18" stroke="#4ade80" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="0" cy="40" r="13" fill="#e2e8f0"/>
+    <!-- check -->
+    <path d="M-38 128 L-8 156 L48 104" fill="none" stroke="#4ade80" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- title text is composited with ImageMagick annotate (see build notes):
+       QoreMeter / One call. One ticket. Verified on chain. /
+       ML-DSA-87 meter tickets - chain-enforced agent mandate - QoreChain testnet -->
+</svg>
