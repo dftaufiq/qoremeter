@@ -1,0 +1,87 @@
+[
+  {
+    "step": "setup",
+    "desk": "0x60d5000b75a1d791fa0f5ae92cb4d1155e15847f",
+    "provider": "0x93eC8696D4531b9548f8Bf9A82F80D15aBC273B5",
+    "buyer": "0x8Dd87Ce627f859F118Ff7A369744213Da496650f",
+    "perPaymentCapQor": "1",
+    "dailyCapQor": "3",
+    "deskBalanceQor": "5",
+    "providerBalanceQor": "2.9"
+  },
+  {
+    "step": "pay-1-genuine-ticket",
+    "kind": "pay",
+    "tx": "0x7444e994d59769c01caff192e49e7e025cb47a0b24e7f407319013724457f094",
+    "status": "success",
+    "block": "11142052",
+    "priceQor": "0.25",
+    "nonce": "1"
+  },
+  {
+    "step": "attack-forged-signature",
+    "kind": "attack",
+    "tx": "0x8201bcaf6cc9b5487f1fe5b371dab5b609a8033658293a5b501a916eb6b651d2",
+    "status": "reverted",
+    "block": "11142056",
+    "revertReason": "BadProviderSignature",
+    "priceQor": "0.25",
+    "nonce": "2"
+  },
+  {
+    "step": "attack-replay",
+    "kind": "attack",
+    "tx": "0x26d7f6dacfb6af2a9570c9af80117e6e24bdb273e5afb414eac6cb17a62a267e",
+    "status": "reverted",
+    "block": "11142059",
+    "revertReason": "TicketAlreadyUsed",
+    "priceQor": "0.25",
+    "nonce": "1"
+  },
+  {
+    "step": "pay-2-genuine-ticket",
+    "kind": "pay",
+    "tx": "0xf796cd8dd37bb81495a939e4b277dbf4a56867bd544e3da44761a8f92f0d6165",
+    "status": "success",
+    "block": "11142062",
+    "priceQor": "1",
+    "nonce": "2"
+  },
+  {
+    "step": "attack-over-per-payment-cap",
+    "kind": "attack",
+    "tx": "0xef25a9e2ee8614a2d490a4efb96d3296c20a241f85ddfb7e18d119b258f04e8a",
+    "status": "reverted",
+    "block": "11142065",
+    "revertReason": "OverPerPaymentCap",
+    "priceQor": "2",
+    "nonce": "3",
+    "revertReasonNote": "Decoded by simulating the identical 2 QOR ticket with a fresh nonce: in today's state the original nonce 3 is already consumed, so a literal re-simulation stops at the nonce check; at broadcast time the desk nonce was 2, the ticket passed it, and the cap check is the only remaining guard that can refuse a genuinely signed, unexpired 2 QOR ticket."
+  },
+  {
+    "step": "pay-3-genuine-ticket",
+    "kind": "pay",
+    "tx": "0x15cc38a4470276f0710af0a13f9ae9e5b93cf0f3391476d53739bc63b9bd4356",
+    "status": "success",
+    "block": "11142068",
+    "priceQor": "1",
+    "nonce": "3"
+  },
+  {
+    "step": "attack-over-daily-cap",
+    "kind": "attack",
+    "tx": "0x00208b77acdada7e0816c9323b3cc011b5dad1c877d84531c0eb942448bc4227",
+    "status": "reverted",
+    "block": "11142071",
+    "revertReason": "OverDailyCap",
+    "priceQor": "1",
+    "nonce": "4"
+  },
+  {
+    "step": "readback",
+    "ticketNonce": "3",
+    "spentTodayQor": "2.25",
+    "deskBalanceQor": "2.75",
+    "providerBalanceQor": "5.15"
+  }
+]
